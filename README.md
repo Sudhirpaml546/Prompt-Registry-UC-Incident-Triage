@@ -138,7 +138,9 @@ Prompt compatibility and output quality should be tested before deploying a repl
 Planned Repository Structure:
 
 ```text
-Versioned-Prompt-Registry/
+Versioned-Prompt-Registry-UC-Incident-Triage/
+│
+├── README.md
 │
 ├── 01_Final_Project_Report/
 │   └── Final_Project_Report.pdf
@@ -146,18 +148,93 @@ Versioned-Prompt-Registry/
 ├── 02_Final_Presentation/
 │   └── Final_Project_Presentation.pptx
 │
-├── 04_Colab_Notebook/
-│   └── Prompt_Registry_Colab_Notebook.ipynb
+├── 03_Colab_Notebook/
+│   └── Prompt_Registry_PartB_Colab_Notebook.ipynb
 │
-├── 05_Source_Code/
-│   └── Versioned_Prompt_Registry_Source_Code.zip
+├── 04_Source_Code/
+│   │
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── AI_USE_DECLARATION.md
+│   │
+│   ├── build_golden.py
+│   ├── check_submission.py
+│   ├── token_count.py
+│   ├── verify_golden.py
+│   │
+│   ├── data/
+│   │   ├── golden_set.jsonl
+│   │   ├── golden_mine.jsonl
+│   │   ├── human_scores.jsonl
+│   │   ├── DATA_STATEMENT.md
+│   │   └── judge_rubric.md
+│   │
+│   ├── docs/
+│   │   └── USE_CASE.md
+│   │
+│   ├── eval/
+│   │   ├── __init__.py
+│   │   ├── evaluate.py
+│   │   ├── judge.py
+│   │   ├── clients.py
+│   │   ├── validation.py
+│   │   ├── compare.py
+│   │   ├── metrics.py
+│   │   │
+│   │   └── results/
+│   │       ├── comparison.md
+│   │       ├── token_counts.csv
+│   │       ├── summary_qwen3-8b.csv
+│   │       ├── summary_deepseek-r1-distill-qwen-7b.csv
+│   │       ├── summary_gpt-oss-20b.csv
+│   │       │
+│   │       ├── qwen3-8b/
+│   │       ├── deepseek-r1-distill-qwen-7b/
+│   │       └── gpt-oss-20b/
+│   │           └── Each model contains:
+│   │               ├── p1_extractor@1.0.0/
+│   │               ├── p2_classifier@1.0.0/
+│   │               ├── p2_classifier@1.1.0/
+│   │               ├── p3_validator@1.0.0/
+│   │               └── p4_reporter@1.0.0/
+│   │
+│   │       Each prompt-version folder contains:
+│   │           ├── cases.csv
+│   │           ├── cases.jsonl
+│   │           └── summary.json
+│   │
+│   ├── models/
+│   │   └── config.yaml
+│   │
+│   ├── registry/
+│   │   ├── __init__.py
+│   │   ├── registry.py
+│   │   └── prompts/
+│   │       ├── p1_extractor__v1.0.0.yaml
+│   │       ├── p2_classifier__v1.0.0.yaml
+│   │       ├── p2_classifier__v1.1.0.yaml
+│   │       ├── p3_validator__v1.0.0.yaml
+│   │       └── p4_reporter__v1.0.0.yaml
+│   │
+│   ├── report/
+│   │   └── REPORT_TEMPLATE.md
+│   │
+│   └── schemas/
+│       ├── __init__.py
+│       ├── base.py
+│       └── usecase.py
 │
-├── 06_Evaluation_Evidence/
-│   └── Complete_Evaluation_Evidence_With_Raw_Results.zip
-│
-├── 07_Project_Documentation/
-│
-└── README.md
+└── 05_Evaluation_Evidence/
+    ├── Evaluation_Evidence_Summary.pdf
+    ├── RAW_RESULTS_AUDIT.json
+    ├── execution_summary.csv
+    ├── macro_f1_by_prompt_model.csv
+    ├── schema_validity_stages.csv
+    ├── p2_classifier_version_comparison.csv
+    ├── qwen_to_deepseek_migration.csv
+    ├── migration_p95_latency.csv
+    ├── failure_observations.csv
+    └── README_EVIDENCE.md
 ```
 
 ## 10. Execution Instructions
