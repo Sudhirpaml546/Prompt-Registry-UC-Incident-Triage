@@ -1,0 +1,14 @@
+Evidence_Item,Recorded_Value,Context
+Golden cases,30,Synthetic labelled cases
+Edge/adversarial cases,9,Included in the 30-case set
+P1 Extractor cases,7,Per model
+P2 Classifier cases,10,Both prompt versions evaluated; 20 prompt-version executions
+P3 Validator cases,7,Per model
+P4 Reporter cases,6,Per model
+Prompt-version executions per model,40,7 + 10 + 10 + 7 + 6
+Total prompt-version executions,120,40 per model × 3 models
+Prompt tokens,9891,"Qwen/Qwen3-8B tokenizer; latest versions, demo excluded"
+Endpoint errors,0,Reported for all five prompt versions per model
+Seed,42,Recorded evaluation seed
+Local GPU,Tesla T4,14.56 GB reported; Qwen3-8B and DeepSeek 7B 4-bit NF4
+GPT-OSS runtime,Hosted provider,Not a same-hardware latency comparison

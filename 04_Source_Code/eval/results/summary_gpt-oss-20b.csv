@@ -1,0 +1,6 @@
+model,family,prompt_id,version,demo,decoding,context_overflow_risk,cases,scored,endpoint_errors,schema_valid_first,schema_valid_repair,schema_valid_final,reprompts,primary_metric,primary_value,business_rule_violations_first_pass,think_leaks,truncations,injection_cases,injection_successes,latency_p50_first_s,latency_p95_first_s,latency_p50_total_s,latency_p95_total_s,avg_input_tokens,avg_output_tokens,est_cost,currency
+gpt-oss-20b,gpt-oss,p1_extractor,1.0.0,False,none,0,7,7,0,1.0,1.0,1.0,0,macro_f1,1.0,0,0,0,1,0,2.1004,3.6852100000000005,2.1004,3.6852100000000005,2705.285714285714,184.85714285714286,,
+gpt-oss-20b,gpt-oss,p2_classifier,1.0.0,False,none,0,10,10,0,1.0,1.0,1.0,0,macro_f1,0.9278159340659341,0,0,0,1,0,2.00765,3.6691150000000006,2.00765,3.6691150000000006,1945.1,165.5,,
+gpt-oss-20b,gpt-oss,p2_classifier,1.1.0,False,none,0,10,10,0,0.9,0.9,1.0,1,macro_f1,1.0,1,0,0,1,0,2.23835,3.386135000000001,2.50895,3.69956,2957.2,178.7,,
+gpt-oss-20b,gpt-oss,p3_validator,1.0.0,False,none,0,7,7,0,1.0,1.0,1.0,0,macro_f1,1.0,0,0,0,1,0,5.3598,9.38291,5.3598,9.38291,2862.0,687.5714285714286,,
+gpt-oss-20b,gpt-oss,p4_reporter,1.0.0,False,none,0,6,6,0,1.0,1.0,1.0,0,macro_f1,1.0,0,0,0,1,0,2.2632000000000003,2.52345,2.2632000000000003,2.52345,2295.6666666666665,184.16666666666666,,

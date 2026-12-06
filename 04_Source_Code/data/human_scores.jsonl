@@ -1,0 +1,2 @@
+// Only if you use LLM-as-judge. At least 5 lines:
+// {"model":"qwen3-8b","prompt_id":"p4_reporter","version":"1.0.0","case_id":"C-01","human_score":4}

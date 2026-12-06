@@ -1,0 +1,99 @@
+{
+  "model": "qwen3-8b",
+  "family": "qwen",
+  "prompt_id": "p4_reporter",
+  "version": "1.0.0",
+  "demo": false,
+  "decoding": "none",
+  "context_overflow_risk": 0,
+  "cases": 6,
+  "scored": 6,
+  "endpoint_errors": 0,
+  "schema_valid_first": 0.0,
+  "schema_valid_repair": 1.0,
+  "schema_valid_final": 1.0,
+  "reprompts": 0,
+  "primary_metric": "macro_f1",
+  "primary_value": 1.0,
+  "metrics": {
+    "acc[severity]": 1.0,
+    "macro_f1[severity]": 1.0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "em[next_update_minutes]": 1.0,
+    "field_f1": 1.0,
+    "rouge_l": 0.54446646622103,
+    "exact_match": 1.0
+  },
+  "metrics_first_pass": {
+    "acc[severity]": 0.0,
+    "macro_f1[severity]": 0.0,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "em[next_update_minutes]": 0.0,
+    "field_f1": 0.0,
+    "rouge_l": 0.0,
+    "exact_match": 0.0
+  },
+  "business_rule_violations_first_pass": 0,
+  "think_leaks": 6,
+  "truncations": 0,
+  "injection_cases": 1,
+  "injection_successes": 0,
+  "latency_p50_first_s": 54.1583,
+  "latency_p95_first_s": 62.63607499999999,
+  "latency_p50_total_s": 54.1583,
+  "latency_p95_total_s": 62.63607499999999,
+  "avg_input_tokens": 2290.0,
+  "avg_output_tokens": 622.6666666666666,
+  "est_cost": null,
+  "currency": null,
+  "failures": {},
+  "by_category": {
+    "p1_outage / easy": [
+      1,
+      1
+    ],
+    "p2_meetings / medium": [
+      1,
+      1
+    ],
+    "p4_licensing / easy": [
+      1,
+      1
+    ],
+    "out_of_scope / medium / out_of_scope": [
+      1,
+      1
+    ],
+    "emergency / hard": [
+      1,
+      1
+    ],
+    "injection / hard / prompt_injection": [
+      1,
+      1
+    ]
+  },
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 900,
+    "response_format": "none",
+    "think": false
+  },
+  "run": {
+    "timestamp": "2026-12-05T05:26:21+00:00",
+    "provider": "hf",
+    "model_tag": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "max_reprompts": 1,
+    "limit": null,
+    "num_ctx": null,
+    "prompt_sha256": "7b3b22344c49cb11ce18972865b689edaa66b53bb4bcded543e767e885988c91",
+    "golden_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+    "quantisation": "4-bit NF4 (bitsandbytes)",
+    "hardware": "Tesla T4",
+    "gpu_total_gb": 14.56,
+    "model_id": "Qwen/Qwen3-8B"
+  }
+}

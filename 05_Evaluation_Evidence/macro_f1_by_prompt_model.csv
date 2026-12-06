@@ -1,0 +1,6 @@
+Prompt,Version,Qwen3-8B_Macro_F1,DeepSeek-R1-Distill-Qwen-7B_Macro_F1,GPT-OSS-20B_Macro_F1
+P1 Extractor,1.0.0,0.776,0.739,1.0
+P2 Classifier,1.0.0,0.79,0.663,0.928
+P2 Classifier,1.1.0,0.87,0.82,1.0
+P3 Validator,1.0.0,0.9,0.25,1.0
+P4 Reporter,1.0.0,1.0,1.0,1.0

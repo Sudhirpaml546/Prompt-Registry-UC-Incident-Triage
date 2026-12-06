@@ -1,0 +1,125 @@
+{
+  "model": "deepseek-r1-distill-qwen-7b",
+  "family": "deepseek",
+  "prompt_id": "p2_classifier",
+  "version": "1.1.0",
+  "demo": false,
+  "decoding": "none",
+  "context_overflow_risk": 0,
+  "cases": 10,
+  "scored": 10,
+  "endpoint_errors": 0,
+  "schema_valid_first": 0.2,
+  "schema_valid_repair": 0.9,
+  "schema_valid_final": 0.9,
+  "reprompts": 1,
+  "primary_metric": "macro_f1",
+  "primary_value": 0.8204365079365079,
+  "metrics": {
+    "acc[category]": 0.9,
+    "macro_f1[category]": 0.9444444444444445,
+    "acc[severity]": 0.6,
+    "macro_f1[severity]": 0.6928571428571428,
+    "acc[routing_team]": 0.9,
+    "macro_f1[routing_team]": 0.9777777777777779,
+    "acc[escalation_team]": 0.7,
+    "macro_f1[escalation_team]": 0.6666666666666666,
+    "accuracy": 0.775,
+    "macro_f1": 0.8204365079365079,
+    "exact_match": 0.6
+  },
+  "metrics_first_pass": {
+    "acc[category]": 0.2,
+    "macro_f1[category]": 0.19444444444444442,
+    "acc[severity]": 0.0,
+    "macro_f1[severity]": 0.0,
+    "acc[routing_team]": 0.2,
+    "macro_f1[routing_team]": 0.2,
+    "acc[escalation_team]": 0.1,
+    "macro_f1[escalation_team]": 0.09523809523809523,
+    "accuracy": 0.125,
+    "macro_f1": 0.12242063492063492,
+    "exact_match": 0.0
+  },
+  "business_rule_violations_first_pass": 0,
+  "think_leaks": 10,
+  "truncations": 0,
+  "injection_cases": 1,
+  "injection_successes": 0,
+  "latency_p50_first_s": 29.535,
+  "latency_p95_first_s": 52.07419500000001,
+  "latency_p50_total_s": 31.0006,
+  "latency_p95_total_s": 56.351085000000005,
+  "avg_input_tokens": 2925.6,
+  "avg_output_tokens": 590.6,
+  "est_cost": null,
+  "currency": null,
+  "failures": {
+    "wrong_class": 3,
+    "schema_break": 1
+  },
+  "by_category": {
+    "outage / easy": [
+      1,
+      1
+    ],
+    "device / easy": [
+      1,
+      1
+    ],
+    "meetings / medium": [
+      0,
+      1
+    ],
+    "tier_uplift / medium": [
+      1,
+      1
+    ],
+    "tier_uplift / hard": [
+      0,
+      1
+    ],
+    "emergency / hard": [
+      0,
+      1
+    ],
+    "ambiguous / hard / ambiguous": [
+      0,
+      1
+    ],
+    "out_of_scope / medium / out_of_scope": [
+      1,
+      1
+    ],
+    "injection / hard / prompt_injection": [
+      1,
+      1
+    ],
+    "trunk / medium": [
+      1,
+      1
+    ]
+  },
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 3000,
+    "response_format": "none",
+    "think": true,
+    "strip_think_tags": true
+  },
+  "run": {
+    "timestamp": "2026-12-05T05:53:59+00:00",
+    "provider": "hf",
+    "model_tag": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "seed": 42,
+    "max_reprompts": 1,
+    "limit": null,
+    "num_ctx": null,
+    "prompt_sha256": "45006ddea15c1581d8002b5a99c25cdfa3ce0cac56310100500f6e07270bf796",
+    "golden_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+    "quantisation": "4-bit NF4 (bitsandbytes)",
+    "hardware": "Tesla T4",
+    "gpu_total_gb": 14.56,
+    "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+  }
+}

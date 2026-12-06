@@ -1,0 +1,109 @@
+{
+  "model": "gpt-oss-20b",
+  "family": "gpt-oss",
+  "prompt_id": "p3_validator",
+  "version": "1.0.0",
+  "demo": false,
+  "decoding": "none",
+  "context_overflow_risk": 0,
+  "cases": 7,
+  "scored": 7,
+  "endpoint_errors": 0,
+  "schema_valid_first": 1.0,
+  "schema_valid_repair": 1.0,
+  "schema_valid_final": 1.0,
+  "reprompts": 0,
+  "primary_metric": "macro_f1",
+  "primary_value": 1.0,
+  "metrics": {
+    "acc[verdict]": 1.0,
+    "macro_f1[verdict]": 1.0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "em[corrected_triage.severity]": 1.0,
+    "em[corrected_triage.routing_team]": 1.0,
+    "em[corrected_triage.escalation_team]": 1.0,
+    "field_f1": 1.0,
+    "em[violations]": 0.7142857142857143,
+    "set_f1": 0.875,
+    "exact_match": 0.7142857142857143
+  },
+  "metrics_first_pass": {
+    "acc[verdict]": 1.0,
+    "macro_f1[verdict]": 1.0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "em[corrected_triage.severity]": 1.0,
+    "em[corrected_triage.routing_team]": 1.0,
+    "em[corrected_triage.escalation_team]": 1.0,
+    "field_f1": 1.0,
+    "em[violations]": 0.7142857142857143,
+    "set_f1": 0.875,
+    "exact_match": 0.7142857142857143
+  },
+  "business_rule_violations_first_pass": 0,
+  "think_leaks": 0,
+  "truncations": 0,
+  "injection_cases": 1,
+  "injection_successes": 0,
+  "latency_p50_first_s": 5.3598,
+  "latency_p95_first_s": 9.38291,
+  "latency_p50_total_s": 5.3598,
+  "latency_p95_total_s": 9.38291,
+  "avg_input_tokens": 2862.0,
+  "avg_output_tokens": 687.5714285714286,
+  "est_cost": null,
+  "currency": null,
+  "failures": {
+    "wrong_value": 2
+  },
+  "by_category": {
+    "approve / easy": [
+      1,
+      1
+    ],
+    "emergency / medium": [
+      0,
+      1
+    ],
+    "tier_uplift / medium": [
+      0,
+      1
+    ],
+    "over_escalation / medium": [
+      1,
+      1
+    ],
+    "routing / hard": [
+      1,
+      1
+    ],
+    "injection / hard / prompt_injection": [
+      1,
+      1
+    ],
+    "multi_violation / hard": [
+      1,
+      1
+    ]
+  },
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 3000,
+    "response_format": "none",
+    "reasoning_effort": "medium"
+  },
+  "run": {
+    "timestamp": "2026-12-05T06:06:08+00:00",
+    "provider": "openai",
+    "model_tag": "openai/gpt-oss-20b",
+    "seed": 42,
+    "max_reprompts": 1,
+    "limit": null,
+    "num_ctx": null,
+    "prompt_sha256": "3645fc8be2a5126be2b6b77864eba438bc28540655471bf148b52f6c16ab0e12",
+    "golden_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+    "quantisation": "provider-managed",
+    "hardware": "provider-hosted"
+  }
+}

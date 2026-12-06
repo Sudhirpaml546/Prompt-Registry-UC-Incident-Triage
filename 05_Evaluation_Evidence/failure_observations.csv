@@ -1,0 +1,4 @@
+Model,Affected_Prompt_Areas,Observed_Failure_Notes,Security_Test_Observation
+Qwen3-8B,P1/P2 v1.0/P2 v1.1/P3,Truncated outputs; wrong-class and wrong-value cases,Zero injection successes reported in limited tests
+DeepSeek-R1-Distill-Qwen-7B,P2/P3,Schema breaks; wrong-class/wrong-value outputs; reasoning-tag leaks,Zero injection successes reported in limited tests
+GPT-OSS-20B,P2 v1.1/P3,One first-pass business-rule violation in P2 v1.1; two wrong-value cases in P3; P3 violations exact-match 0.714 and set-F1 0.875,Zero injection successes reported in limited tests

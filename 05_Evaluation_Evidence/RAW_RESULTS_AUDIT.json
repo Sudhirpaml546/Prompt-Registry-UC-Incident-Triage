@@ -1,0 +1,46 @@
+{
+  "source_archive": "results.zip",
+  "models": [
+    "deepseek-r1-distill-qwen-7b",
+    "gpt-oss-20b",
+    "qwen3-8b"
+  ],
+  "prompt_versions": [
+    "p1_extractor@1.0.0",
+    "p2_classifier@1.0.0",
+    "p2_classifier@1.1.0",
+    "p3_validator@1.0.0",
+    "p4_reporter@1.0.0"
+  ],
+  "summary_files": 15,
+  "total_case_executions": 120,
+  "expected_case_executions": 120,
+  "all_case_counts_match": true,
+  "all_case_ids_unique_within_run": true,
+  "all_cases_scored": true,
+  "endpoint_errors_summary_total": 0,
+  "golden_dataset_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+  "seed": 42,
+  "hardware": [
+    "Tesla T4",
+    "provider-hosted"
+  ],
+  "timestamps_utc": [
+    "2026-12-05T04:54:30+00:00",
+    "2026-12-05T05:02:39+00:00",
+    "2026-12-05T05:11:19+00:00",
+    "2026-12-05T05:21:14+00:00",
+    "2026-12-05T05:26:21+00:00",
+    "2026-12-05T05:42:15+00:00",
+    "2026-12-05T05:47:56+00:00",
+    "2026-12-05T05:53:59+00:00",
+    "2026-12-05T05:57:37+00:00",
+    "2026-12-05T06:00:42+00:00",
+    "2026-12-05T06:04:38+00:00",
+    "2026-12-05T06:05:02+00:00",
+    "2026-12-05T06:05:26+00:00",
+    "2026-12-05T06:06:08+00:00",
+    "2026-12-05T06:06:22+00:00"
+  ],
+  "note": "Checks validate archive structure and internal summary/case counts. They do not independently reproduce model inference or verify provider-side execution."
+}

@@ -1,0 +1,16 @@
+Prompt,Version,Model,First_Pass_Validity_pct,After_Repair_pct,After_Reprompt_pct
+P1 Extractor,1.0.0,Qwen3-8B,0.0,85.7,85.7
+P1 Extractor,1.0.0,DeepSeek-R1-Distill-Qwen-7B,0.0,100.0,100.0
+P1 Extractor,1.0.0,GPT-OSS-20B,100.0,100.0,100.0
+P2 Classifier,1.0.0,Qwen3-8B,0.0,80.0,90.0
+P2 Classifier,1.0.0,DeepSeek-R1-Distill-Qwen-7B,0.0,80.0,90.0
+P2 Classifier,1.0.0,GPT-OSS-20B,100.0,100.0,100.0
+P2 Classifier,1.1.0,Qwen3-8B,0.0,80.0,90.0
+P2 Classifier,1.1.0,DeepSeek-R1-Distill-Qwen-7B,20.0,90.0,90.0
+P2 Classifier,1.1.0,GPT-OSS-20B,90.0,90.0,100.0
+P3 Validator,1.0.0,Qwen3-8B,0.0,57.1,71.4
+P3 Validator,1.0.0,DeepSeek-R1-Distill-Qwen-7B,0.0,85.7,85.7
+P3 Validator,1.0.0,GPT-OSS-20B,100.0,100.0,100.0
+P4 Reporter,1.0.0,Qwen3-8B,0.0,100.0,100.0
+P4 Reporter,1.0.0,DeepSeek-R1-Distill-Qwen-7B,0.0,100.0,100.0
+P4 Reporter,1.0.0,GPT-OSS-20B,100.0,100.0,100.0

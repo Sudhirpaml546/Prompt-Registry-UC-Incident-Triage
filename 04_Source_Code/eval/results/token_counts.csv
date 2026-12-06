@@ -1,0 +1,6 @@
+prompt_id,version,tokens,of_which_json_schema,repeated_line_share,demo,latest,tokenizer
+p1_extractor,1.0.0,2577,476,0.0,False,True,Qwen/Qwen3-8B
+p2_classifier,1.0.0,1787,275,0.0,False,False,Qwen/Qwen3-8B
+p2_classifier,1.1.0,2531,275,0.0,False,True,Qwen/Qwen3-8B
+p3_validator,1.0.0,2648,448,0.0,False,True,Qwen/Qwen3-8B
+p4_reporter,1.0.0,2135,200,0.0,False,True,Qwen/Qwen3-8B

@@ -1,0 +1,5 @@
+Prompt,Qwen3-8B_p95_seconds,DeepSeek_7B_p95_seconds
+P1 Extractor,108.83,32.72
+P2 Classifier v1.1,90.23,56.35
+P3 Validator,145.26,50.07
+P4 Reporter,62.64,34.46

@@ -1,0 +1,6 @@
+model,family,prompt_id,version,demo,decoding,context_overflow_risk,cases,scored,endpoint_errors,schema_valid_first,schema_valid_repair,schema_valid_final,reprompts,primary_metric,primary_value,business_rule_violations_first_pass,think_leaks,truncations,injection_cases,injection_successes,latency_p50_first_s,latency_p95_first_s,latency_p50_total_s,latency_p95_total_s,avg_input_tokens,avg_output_tokens,est_cost,currency
+qwen3-8b,qwen,p1_extractor,1.0.0,False,none,0,7,7,0,0.0,0.8571428571428571,0.8571428571428571,1,macro_f1,0.7755555555555556,0,7,1,1,0,47.2373,61.47508,47.2373,108.83141,3174.1428571428573,671.8571428571429,,
+qwen3-8b,qwen,p2_classifier,1.0.0,False,none,0,10,10,0,0.0,0.8,0.9,2,macro_f1,0.7903769841269841,0,10,2,1,0,36.1532,56.99989,36.1532,105.21910500000001,2301.6,584.6,,
+qwen3-8b,qwen,p2_classifier,1.1.0,False,none,0,10,10,0,0.0,0.8,0.9,2,macro_f1,0.8702020202020202,0,10,2,1,0,42.3969,57.808835,42.3969,90.225105,3193.0,615.0,,
+qwen3-8b,qwen,p3_validator,1.0.0,False,none,0,7,7,0,0.0,0.5714285714285714,0.7142857142857143,3,macro_f1,0.9,0,7,3,1,0,61.37,72.9903,61.37,145.26265,4029.5714285714284,1028.142857142857,,
+qwen3-8b,qwen,p4_reporter,1.0.0,False,none,0,6,6,0,0.0,1.0,1.0,0,macro_f1,1.0,0,6,0,1,0,54.1583,62.63607499999999,54.1583,62.63607499999999,2290.0,622.6666666666666,,

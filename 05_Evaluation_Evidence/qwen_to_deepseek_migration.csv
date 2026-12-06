@@ -1,0 +1,5 @@
+Prompt,Macro_F1_Qwen_to_DeepSeek,DeepSeek_Final_Validity_pct,Migration_Gate,Recorded_Reason
+P1 Extractor,0.776 -> 0.739,100.0,FAIL,Macro-F1 degradation exceeded 2-point tolerance
+P2 Classifier v1.1,0.870 -> 0.820,90.0,FAIL,Final schema validity below 95%; quality gate failed
+P3 Validator,0.900 -> 0.250,85.7,FAIL,Final schema validity below 95%; quality gate failed
+P4 Reporter,1.000 -> 1.000,100.0,PASS,All listed migration gates passed

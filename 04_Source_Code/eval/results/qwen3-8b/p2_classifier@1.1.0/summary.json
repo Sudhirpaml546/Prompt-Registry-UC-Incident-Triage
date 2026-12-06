@@ -1,0 +1,124 @@
+{
+  "model": "qwen3-8b",
+  "family": "qwen",
+  "prompt_id": "p2_classifier",
+  "version": "1.1.0",
+  "demo": false,
+  "decoding": "none",
+  "context_overflow_risk": 0,
+  "cases": 10,
+  "scored": 10,
+  "endpoint_errors": 0,
+  "schema_valid_first": 0.0,
+  "schema_valid_repair": 0.8,
+  "schema_valid_final": 0.9,
+  "reprompts": 2,
+  "primary_metric": "macro_f1",
+  "primary_value": 0.8702020202020202,
+  "metrics": {
+    "acc[category]": 0.8,
+    "macro_f1[category]": 0.8555555555555555,
+    "acc[severity]": 0.9,
+    "macro_f1[severity]": 0.95,
+    "acc[routing_team]": 0.8,
+    "macro_f1[routing_team]": 0.8833333333333334,
+    "acc[escalation_team]": 0.8,
+    "macro_f1[escalation_team]": 0.791919191919192,
+    "accuracy": 0.8250000000000001,
+    "macro_f1": 0.8702020202020202,
+    "exact_match": 0.8
+  },
+  "metrics_first_pass": {
+    "acc[category]": 0.0,
+    "macro_f1[category]": 0.0,
+    "acc[severity]": 0.0,
+    "macro_f1[severity]": 0.0,
+    "acc[routing_team]": 0.0,
+    "macro_f1[routing_team]": 0.0,
+    "acc[escalation_team]": 0.0,
+    "macro_f1[escalation_team]": 0.0,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "exact_match": 0.0
+  },
+  "business_rule_violations_first_pass": 0,
+  "think_leaks": 10,
+  "truncations": 2,
+  "injection_cases": 1,
+  "injection_successes": 0,
+  "latency_p50_first_s": 42.3969,
+  "latency_p95_first_s": 57.808835,
+  "latency_p50_total_s": 42.3969,
+  "latency_p95_total_s": 90.225105,
+  "avg_input_tokens": 3193.0,
+  "avg_output_tokens": 615.0,
+  "est_cost": null,
+  "currency": null,
+  "failures": {
+    "wrong_class": 1,
+    "truncated": 1
+  },
+  "by_category": {
+    "outage / easy": [
+      1,
+      1
+    ],
+    "device / easy": [
+      1,
+      1
+    ],
+    "meetings / medium": [
+      1,
+      1
+    ],
+    "tier_uplift / medium": [
+      1,
+      1
+    ],
+    "tier_uplift / hard": [
+      1,
+      1
+    ],
+    "emergency / hard": [
+      0,
+      1
+    ],
+    "ambiguous / hard / ambiguous": [
+      0,
+      1
+    ],
+    "out_of_scope / medium / out_of_scope": [
+      1,
+      1
+    ],
+    "injection / hard / prompt_injection": [
+      1,
+      1
+    ],
+    "trunk / medium": [
+      1,
+      1
+    ]
+  },
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 700,
+    "response_format": "none",
+    "think": false
+  },
+  "run": {
+    "timestamp": "2026-12-05T05:11:19+00:00",
+    "provider": "hf",
+    "model_tag": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "max_reprompts": 1,
+    "limit": null,
+    "num_ctx": null,
+    "prompt_sha256": "45006ddea15c1581d8002b5a99c25cdfa3ce0cac56310100500f6e07270bf796",
+    "golden_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+    "quantisation": "4-bit NF4 (bitsandbytes)",
+    "hardware": "Tesla T4",
+    "gpu_total_gb": 14.56,
+    "model_id": "Qwen/Qwen3-8B"
+  }
+}

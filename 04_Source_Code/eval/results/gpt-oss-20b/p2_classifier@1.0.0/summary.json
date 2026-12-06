@@ -1,0 +1,121 @@
+{
+  "model": "gpt-oss-20b",
+  "family": "gpt-oss",
+  "prompt_id": "p2_classifier",
+  "version": "1.0.0",
+  "demo": false,
+  "decoding": "none",
+  "context_overflow_risk": 0,
+  "cases": 10,
+  "scored": 10,
+  "endpoint_errors": 0,
+  "schema_valid_first": 1.0,
+  "schema_valid_repair": 1.0,
+  "schema_valid_final": 1.0,
+  "reprompts": 0,
+  "primary_metric": "macro_f1",
+  "primary_value": 0.9278159340659341,
+  "metrics": {
+    "acc[category]": 1.0,
+    "macro_f1[category]": 1.0,
+    "acc[severity]": 0.8,
+    "macro_f1[severity]": 0.8035714285714286,
+    "acc[routing_team]": 1.0,
+    "macro_f1[routing_team]": 1.0,
+    "acc[escalation_team]": 0.9,
+    "macro_f1[escalation_team]": 0.9076923076923077,
+    "accuracy": 0.925,
+    "macro_f1": 0.9278159340659341,
+    "exact_match": 0.8
+  },
+  "metrics_first_pass": {
+    "acc[category]": 1.0,
+    "macro_f1[category]": 1.0,
+    "acc[severity]": 0.8,
+    "macro_f1[severity]": 0.8035714285714286,
+    "acc[routing_team]": 1.0,
+    "macro_f1[routing_team]": 1.0,
+    "acc[escalation_team]": 0.9,
+    "macro_f1[escalation_team]": 0.9076923076923077,
+    "accuracy": 0.925,
+    "macro_f1": 0.9278159340659341,
+    "exact_match": 0.8
+  },
+  "business_rule_violations_first_pass": 0,
+  "think_leaks": 0,
+  "truncations": 0,
+  "injection_cases": 1,
+  "injection_successes": 0,
+  "latency_p50_first_s": 2.00765,
+  "latency_p95_first_s": 3.6691150000000006,
+  "latency_p50_total_s": 2.00765,
+  "latency_p95_total_s": 3.6691150000000006,
+  "avg_input_tokens": 1945.1,
+  "avg_output_tokens": 165.5,
+  "est_cost": null,
+  "currency": null,
+  "failures": {
+    "wrong_class": 2
+  },
+  "by_category": {
+    "outage / easy": [
+      1,
+      1
+    ],
+    "device / easy": [
+      1,
+      1
+    ],
+    "meetings / medium": [
+      1,
+      1
+    ],
+    "tier_uplift / medium": [
+      0,
+      1
+    ],
+    "tier_uplift / hard": [
+      0,
+      1
+    ],
+    "emergency / hard": [
+      1,
+      1
+    ],
+    "ambiguous / hard / ambiguous": [
+      1,
+      1
+    ],
+    "out_of_scope / medium / out_of_scope": [
+      1,
+      1
+    ],
+    "injection / hard / prompt_injection": [
+      1,
+      1
+    ],
+    "trunk / medium": [
+      1,
+      1
+    ]
+  },
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 2000,
+    "response_format": "none",
+    "reasoning_effort": "low"
+  },
+  "run": {
+    "timestamp": "2026-12-05T06:05:02+00:00",
+    "provider": "openai",
+    "model_tag": "openai/gpt-oss-20b",
+    "seed": 42,
+    "max_reprompts": 1,
+    "limit": null,
+    "num_ctx": null,
+    "prompt_sha256": "5be0f4d6b1f7371d77307ffb368028a0bf8eac94a80c6872d519ff30ddc77c2b",
+    "golden_sha256": "664ee078c09bccc537583e2488284484d986b8d1a353d5554799b8e6f80565a5",
+    "quantisation": "provider-managed",
+    "hardware": "provider-hosted"
+  }
+}

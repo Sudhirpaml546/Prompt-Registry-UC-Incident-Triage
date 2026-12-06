@@ -1,0 +1,485 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Sudhir Kumar)
+/CreationDate (D\07220261205063310\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261205063310\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (Versioned Prompt Registry \055 Final Project Report)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 11 0 R 14 0 R 16 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 7092
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .905882 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Versioned Prompt Registry | Final Project Report) Tj T* ET
+BT 1 0 0 1 520.4845 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 756.5197 cm
+Q
+q
+1 0 0 1 57.02362 728.5197 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 23 Tf 28 TL (VERSIONED PROMPT REGISTRY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 688.5197 cm
+q
+BT 1 0 0 1 0 21 Tm 16 TL /F1 11 Tf .321569 .396078 .47451 rg (Schema-Validated Evaluation and Model Migration) Tj  T* (Unified-Communications Incident Triage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 675.3197 cm
+q
+1.2 w
+1 J
+.184314 .458824 .647059 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 624.3197 cm
+q
+BT 1 0 0 1 0 30 Tm 13 TL /F2 9 Tf 0 0 0 rg (Final project report) Tj /F1 9 Tf  T* (Prepared from the executed Google Colab notebook and its generated comparison output) Tj  T* (Report date: 5 December 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 604.1465 cm
+Q
+q
+1 0 0 1 57.02362 560.1465 cm
+q
+.780392 .835294 .890196 RG
+.6 w
+.933333 .952941 .972549 rg
+n -8 -8 497.2283 55 re B*
+Q
+q
+BT 1 0 0 1 0 30 Tm -0.084975 Tw 13 TL /F2 9 Tf 0 0 0 rg (Evidence boundary.) Tj /F1 9 Tf ( All model-performance figures in this report are transcribed from the uploaded executed notebook's) Tj T* 0 Tw (generated evaluation output. No scores have been recalculated, rounded beyond the displayed precision, or invented.) Tj T* (Where the notebook does not provide a value \(for example, estimated hosted cost\), it is reported as unavailable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 528.1465 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Executive summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 469.1465 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (This project implements a versioned prompt registry for a synthetic managed-service-provider service desk handling) Tj T* (unified-communications \(UC\) incidents. Four prompts cover extraction, classification, SOP validation and reporting. The) Tj T* (evaluation ran three model configurations against 30 golden cases \(40 prompt-version case runs per model because the) Tj T* (classifier has two versions\), with full runs recorded and zero endpoint errors for each model.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 398.1465 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (GPT-OSS-20B achieved the highest displayed final macro-F1 for P1, P2 v1.1 and P3, and tied with the other models at) Tj T* (1.000 for P4. Qwen3-8B improved from 0.790 to 0.870 macro-F1 on the classifier after prompt revision. However, the) Tj T* (attempted Qwen-to-DeepSeek migration failed the overall migration gates: only P4 passed all listed gates. These results) Tj T* (are promising but are not sufficient to establish production readiness because the golden set is small and synthetic,) Tj T* (repair/re-prompt steps affect final validity, and the hosted GPT-OSS run is not a same-hardware comparison.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 366.1465 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Project scope and design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 307.1465 cm
+q
+BT 1 0 0 1 0 43 Tm 13 TL /F2 9 Tf 0 0 0 rg (Use case:) Tj /F1 9 Tf ( synthetic UC incident triage, including service-impact extraction and routing decisions.) Tj  T* /F2 9 Tf (Prompt set:) Tj /F1 9 Tf ( P1 Extractor v1.0.0; P2 Classifier v1.0.0 and v1.1.0; P3 Validator v1.0.0; P4 Reporter v1.0.0.) Tj  T* /F2 9 Tf (Registry/evaluation components:) Tj /F1 9 Tf ( file-backed prompt registry, semantic versioning, model-specific configuration,) Tj T* (schema validation, deterministic repair, re-prompt handling, metrics, evaluation logs and migration gates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 284.1465 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Prompt responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 184.1465 cm
+q
+1 1 1 rg
+n 0 76 498.8976 -19 re f*
+.960784 .972549 .984314 rg
+n 0 57 498.8976 -19 re f*
+1 1 1 rg
+n 0 38 498.8976 -19 re f*
+.960784 .972549 .984314 rg
+n 0 19 498.8976 -19 re f*
+.090196 .211765 .364706 rg
+n 0 95 498.8976 -19 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.7 Tm /F2 7.3 Tf 9 TL (Prompt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.7 Tm /F2 7.3 Tf 9 TL (Input / responsibility) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.7 Tm /F2 7.3 Tf 9 TL (Output purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (P1 Extractor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Unstructured incident ticket text) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Structured incident record) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (P2 Classifier) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Incident record and triage context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Category, P1\226P4 severity, owning team and escalation team) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (P3 Validator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Triage output plus SOP rules R1\226R7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Audit verdict, violations and proposed correction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (P4 Reporter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Validated incident/triage information) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Customer status update and engineer handover) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.843137 .870588 .905882 RG
+.35 w
+n 0 95 m 498.8976 95 l S
+n 0 0 m 498.8976 0 l S
+n 0 0 m 0 95 l S
+n 498.8976 0 m 498.8976 95 l S
+n 0 76 m 498.8976 76 l S
+n 0 57 m 498.8976 57 l S
+n 0 38 m 498.8976 38 l S
+n 0 19 m 498.8976 19 l S
+n 96.37795 0 m 96.37795 95 l S
+n 286.2992 0 m 286.2992 95 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 152.1465 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Dataset and execution design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 93.14646 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The notebook reports 30 golden cases, including 9 edge/adversarial cases. The prompt case counts were P1: 7, P2: 10,) Tj T* (P3: 7 and P4: 6. P2 v1.0.0 and v1.1.0 were both evaluated against the same 10 classifier cases. Thus, each model) Tj T* (completed 40 prompt-version case executions. The run-verification cell reports limit=None and endpoint_errors=0 for all) Tj T* (five prompt versions for each of the three models.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.090196 0.211765 0.364706 rg
+BT
+/F2-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 57 610 Tm
+(Prepared by\072 Sudhir Kumar    \174    ID No\072 2025paml546) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2830
+>>
+stream
+GauHN>Bei3&UsJXR$XE),Sgf=i!%D)]c6.ABA;RCmZV!+$+:[LUd@u1\u.d,"+Z%q8!IP#gc1T.%PdQ`n6phbOo`NDAj5B.JEnXhhCr=WVK]fY&MX.m5"s;:T92ME/;Sj&0b'<LLt#cO^3i$f+`,I3#T9<uLc>Z867*o`.gUhO4R?@riTjW^,fY:H7CFO6+?9hWJ-^k)*(VJE.MJcKFU-J!F[gUB!YL7pVCOY+>uc#J(2<lBWcGLbi/>1mlDAlZs2%K2Uq+5=:!L(R>uo2hR!s\P>A^gPRo:LD&Irr59(*Ma?B<Fr%G)nDiP\#K_B9QV72/ZF*[7L)!j,90>oNGAHK=8<V1NiJDH#R,;Y[n)`MNP>-HS,%jb#%gs/6:mb"CQK".Ya:0OLjU6VTi30Rr+WPo1b1OV`jbfXnuYgKmo\IF/Md4O'G\dCQQ:["2JYFTWe`>mCW`gm@h'RnRUO(X`?oJ6La/bB0HTVH&@oN7?ia`FDr6`C^jSCss:dQK<OtSEXD'4Is;HCR-s<WN(%;'_(YA^Z"l+M&/YNn_/uap'h&c%rM/EV:K"=HC0(gP@&=,ZTOlD)^b)4CfR;S0@L+$+>;n;`[Ah7B37i>=Te]:&b"-$FRlW=?RM@M)i3%AJ7_rLRsPTZ=k;;dkb#n3Tdg+WE,h_R4<VOj3mafq#=9_*p&j94`DHmdL]lT),=*kF33YpeKMt7"&!(G=8K40>*(H^'Fep#*4:WTnkYYC?e;gbRNl8_IXjM*Oc>qH18$.38'HjJnOYop22n29@/%Ed&\s]YK\otB;h-K8NA(d8^Q0$=&U5@u@<nobQ\'$"#V7;n^[!mOjC8u([os3AI6Y]`"o;\>90ZuKbFJeVLMqq@7W^ild,9QqVEJ6!MHC^s0b#mP7Y5[:O=K?1sACY2C/J+_@[=n0+ir_*ObJA.DbrnE2T:V.b^$3A;Ma'0a"l:OSY!9T.0P4&s7R73%DpO5uBUf>:^+mYVM;L?DMlp"&pN7D<7:S"&)am3himiI'a,+^qn[R0Y2](5LcVq.h;+"%Fp*/Zj?qAnCo*3u^,jpst9EM]XS@?,KAJb#/Vb2[hVF_IFL?Gm"1djhbl(I+ie5:A<*#$a]_q/-0(Jd!30iINQpK:jeD%M,H`J>0FncYM!%1_brCW@jl)=(+%Qb(gXX;JRNee?ah8-d0ea\b0O#RMP76=2jGc[R8gJWTsX"S]mb:<Ln9'LEc]g.)tlh*r"hZ[X9EXYKV?7oNjc`RE!T*o@5d^>/W[+[tGTpu:jF*m!BbaA4h-KoWdaXVbF+'W4&ZhmQn4Qbo@L`+]$nSDBd^U8OCc+d?;ljmYp']6ndgWRE<^B+%iga-Aa/qC7Q#i&G:rPtR\gVl[(B6WsA-^cd^\YA(q;e^)>$A/4I/OHlA'<^0ef-i_6/lE-Qu#_="!rKNok?[\'OLoc%p\5e#&=8cr+BB([EH/QZk^uehb9+D#PVD'nK(k<j2YAt\U5ZBu0-PFrG\Xm#!58ephGh6r@rY\)$S2_Ku4l(8W;8A*qU+I4rj;d[\VgWatGQg^M;nsp3eP#Y9VodaDi;[h0p%-X0T)Ka[^E'D]#I_iob9j8qiC#VI=hQL;H3-.;9RA_lDAc:s#84RG(%]->>FclNI0$c;5nN\mf]iSj)-B[<JY_[*dL]Yn#EFW^Gh:Ti3G"N(>4*:l3<had8gEdC4*_sIjcc"B`_J-G[nP.hfBD:f7uMe_[F9XDqWtm],`0.lq\b5()G#l^#XU-IIbRbhAjV/=+>V=D5bj[Uh05\W;d,Y9qS/+HiB.DXUope)^GU1iHo6$L>P$C!"B,BiW"%p>>Nt(4(<r+QX=FpU];hp7^c&(Xl:SDO+`$`3U26Ko0@_OpAI&?e73qQ;/8>@[["+QZDjcts9Ng"Io3kr@9pufY\e;uj.Z8Y@lbb@='83OG')4&*:tr'P(N=".o^&\=?hOl6\tH[W(C&d@'X`(S\BqY_Y/i[U@\6K='iEVU4!o'_'1foALtj7"f'E1Qd^sr0elM^:I2[hiFp6#[>Ft1]iica/i'.71LjI/97kGO`%Qjb?2pHZtoH"#]4b_(d\6%lNK\LC+d$/A_Eci@,&;_I<@A-kkL1;DUMdXE_M1t5*?`.>+>40pf\5429q`=D@H)+2pA+_6Ks.`htI/HroOcqRBGq*a)RFVU<"rOS?n-"5d'0Id>[isfMN-u(OI&k;!JnllcAOtYK-6(:NNs%u[N9[U,-H+_!D,`53G>+qW/g!3B,i'BZ4^n86_)TR7o\5JS%P/I>DL!)0D.Oi@_c7+89Ku5>\Akmn`gQ:/k%TA1`933_`uIkW!Q"7.j8(KK48@$D9_#H%3TFrF;uaFFnA@(k-aUY8^cU@5M%$!P.1%Fb8;8?<bC7/'-^Wj]n5B4r4RdspmUR+.WDAPQG9lZVO#aiaHTCSI]J?pP>'nPOUM!_@Hi84jl0dlnZ!U3BpBBM.faO%X+@pYnU?i8TlnUtCa_)7)p2=T!,;fo@D#2aAS2d1(SO\n"FU]]6PhUI;a^*M3`M9saQbh':Fr9U,AP\D2+qXU!T.QSj?s;$mk&b#f*F%+PAR!-d;Q5+<bT+1<dj';#2O/QtD0]/o78r*X\Ua'&bLO<?(7no8QsJs@Vnp[N0-,,4!M\&IPLCtY8npctoI.:l`PhlA;&$CaGBNrWgMZc@NBt<'[VlGR64IAs"Em^&]e"h[00=hP@c!.O#":)&^dMuD+O-CPGpR8KLkY,9+pPKnn:&T24icegc5<raRkD&'>=Y(\DX++91LH,?p]Ro9?!oGSmi0cS[@%>AE%7,ckq"Wb2S5OEm&d5ZRqld/4G/?orrM@pXm#~>
+endstream
+endobj
+13 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3247
+>>
+stream
+Gau0F=``'5(4OT53%n3?W*%H]^_7,eMH_koL89(:M^#WIJJP",-F`E(^Ye:Ag9P5/Nf%83>(+uj/:AFp9`29YT1MfMrg'^i/[B3(?'+.d0&?Lq+)`f]>Ss1#=AD+N(mnVHOqI4k2LYDm_XM5[;35E.VX=.:\[LI"OWRFqT'I<'2gCV8bsfYu^cl^o3YmG`fp2jIY3/9O9nqhWAe\.Nj:,-;W+KLoL?&-5:U`>Y^5Apcb<jEe<gEKlTeBlCekPg.s.eneLbjM[9dIBU0!"+Lh0u-Rf?AD/gGTL"FM1u6ZZmq?)=7,,CZm?9-Vb5?L?Ee6XN8C:,89@*@9ZdjHXo+M)jpVr/ge-QiTf,Db@ac+-JN##5r<SM6(.;X(=be-5dbo.JAWS@_,(9XA_pf(X2=@\)mBR>Lu>KR3[$'9&^-AII,9[rR>10+F8!Lb^tFsq:K2HN)iG^H*Y.e/RYGBV?3IcT[L?k&ZLgF^YWs6W<B8$qLH''<:$$t#,CisAPF6RflB7b`PFlZ;!&P*_]`^n!9<3O[RI[1qpPRs>:3`sK\9G+b\m:/!;,^'hplr`qe4o*185kAVbo5<S29jnd8tqJq8c08obFYH0>h2lXapi3T_DKBo\s=>dZW)XA\;!1]5r7hAAm`fQbF\ZCS[C=4<Eg_g_^K2fFkauUCB:aAc#U/<5o]IEH.kAY]RVgMEZM(.<@+MX)%1/`Uah*GF'@K*"d\-H7SQI?$$6&7CuMt^17+IUnZ$K(CR/7I@*Rd[aO3?<"Q.4!>!qVec1;bQ[jWbaZ]#[h+=UdlTYe#nc@D)Hs&'DX&7U&4`:rL4C\e&\+jI;Aj(oX(K537_LMP/#/MM+,UI]R&!Kqlg3IkZ;!0V3f)'mO5mE?WGdW#W@QaBm=\^8QoYO'iM.FiH48L@pE>K#D,;:c0+$Y6!?'%FkofMm^'XQCXjX@+,YI>)V*/T:r>^D^Rp7ki,D/V"3o3Gmb%AP>?uVHK`QjX!7n`OOLs-,)am#R:&f"*5Nlr(>333P1j]F)s.Fbqh'9TurtDR-,R:SYkS>?1.'(5)V?/P7DMn*U_r^Ikns3IX,Pf*+Xaq!Y?D:OA&b#Q%IZg1[C42.$k?<jtq-4jknJZ]3_eP+Sld!)@JVd@=/T1*R.CP.;*qdU-Ut=`*-2J.$;PanRft5<\`$C+U2[q^@uK8Eqi>/('4#gQC4i38e#IQ>FS@_Zkg<N'Sb$TC.Jm`bqtKNA;,Oa&VMY4#*pcreY6LPih^84L!Pr(W<<nMi49)D7R5h)W"il2pB$0k7U&rG$Os$fZ?VR!qCZ<ji]palOP3Wq619\W*Jno$,J`*]raj@%FdJ2c"lb5D+MF^JE\2?;^eHd1/k(<ubgnhF)?24eZ@g[a/\'n9AT:BVfLr/B-Xq="VRif<J/+N,]*T]3DONQ\/eLD8+e6`8MD\qdP`p6Ujsc59E/1/+P=t.>OG'P%/'[[oi4s#PM+C:8P.M>icK\:4lB1_?jl"iAD;SF)^7Os'M"*'V!1d13JZ`4EVtE*/+1[L`2[D<59?+lC?3^dF)cUCTP2Y!rC)9QuQ9pa3<G<q`&mCL-kQol<o:_7^m3BHIq5W7Vcngf:OXlhZB>f?7SF.c+i#)+G[OH93V7O@de!_jS:`44T5hS01O&1?>kT4B/51(9N&lhe96Hr!-C]#nZWVF$LdNi\87jsI1$C,mAZq.*[GY#ec-`^%i,XB\1JQG&OT[]dZ>@rXgTB?&4O6;&B.[GHsd/gOGp5g.-0BO.M@K7)@5mrSr<9=aHM4\9>fDfDBjDU&Ab0soJh2T>X0@mZ^RQ%#Q+]>,:CM.kWSaH7/arXE>`A;Tj:T#>U4GEq@\[X<9n%[HV'p^Ooh=]ep3kLFD-O!7SGZeX"_.O'"N(X"];f#RC.#EbsRPlT]%B^GbHsNI-BFp!".][m"798<K'-%d1J,j#=X;#q.\<e[DD9L:25j#V?)O\]:A4]5mdP?=9>bran=]?-b":@"$.Pn1ONtAjr87]#YoQ_mf&/Qa?hOS-]dNnQP0gKtYag.XL>@nKIKSp1b'qf7s"2d"Tri$VFgZ%m[&c!al75CUQp0=ta&U04P^Bp,7CtbTKp`o"^]0i'JLPOZ<-=FI/mWT+k.&T>-7%UMn5h\gEqKmtMc!a)ga'E(4HH7m>_jR:>k9eN3S:H4L=mG,]npbip;aJ&*i15pP!dM5l#Wip@<p1L*'f]\leFcF'O%+:75"GG&5#4d;CS]q(p>O,-i[>J\nr;!7bN#5'62ET:h'4S![dY/PTCI:r-Iu"E`hJMY&a)`lD*s=NB,hF>;pp3L=W7?QDjNN#T>o#5RFHND1a5Cmp"dm;8K`s:IJrT_?Z-/E^+.b*1aUKi,MQ"*[RZq7cq"tpF+A84;6&=A#EL!*S6%2n]Uaf%3)4563!)"3D4ZL,316N4:c"+k]CmLb`f[u4c+@j=RMC.i'j;>TlSY+jJ]X\=G3j8M34:UM3.m@GBul7nTr-0]+Cfb25\?N[Eaj211?41_"dsA+Ijnp@;2Eo^!h<,V7TBILZ$A'1jL-ioe%](Rrk5m"L@RErE3ck5oCMsdM$J81_=8WFrq>^/Vk`ZD<DT0(]4ufU]?Wac2-ALZD%8`LHualO:*,$&4S9(A>mqM<e1]`R0j)4i^OW)rO@e(V+;H</Z4-S<.g,^LOMgD\@CpE(SoR#ul\Fl=@p.64]\NP!?i>BE/EZ;(C^)&YZJc85ZQgHK6?UjfDtn:+&NTak?K,Nh+.VEFB,^=o2[TuJ%M;J,kk"e]jEofg8"I6%eWkpZ*cPe9jZVC<L7fk7Di""UTqbM'Rh0mJQ%7qSpY\nNAuWE@:3:aSh[0&9K'G^K;BKPrWbe"Pa_#HR5&C0F$LpSMh<Li#F1/skq`E>2F>j2'KtI:1kZitl!m/V8k:#dHV^!mZV<X-N4&trY),O8^Kis`CjMaBN,@kC?kT,th-A>:encFigfCKVHK4h<3r*9e:[&@PsMnKEq2nE+ufbq,O5f*EPRX"V]OiKif+@H:2dn=%oP\nsqKPHAX*a/).XsrIWA38Q&hVdamV9^sbpA-T9W"qs-bk5M<n,.#QL`C\AZk3R/b7#!-04j.q##\iYSHX,h0.,ZRSA=f?Qb;[*4i;_g"F>l`@!G-&gP512=<lF:I=8<mZ(&OkR_06%CA4GscH4_J13Or*p^ZW*[=^;W2cc-Vk%b'B[/,gd[rQ0*?su%90l[Ye98k[&X)tM!MS!`Tj@>-TC`]d'P0B,*I_,;=#>\u1~>
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2607
+>>
+stream
+Gatm<gQ(#X&q-CUW4,G9,#(t2/fs)iJ`F[Nms<t*nusgPBTXU?1LsG=9o^c45<c!6(Jthn2M,=e)8"GTFfO`VWG9Bdi@"?6o8;c/%D@!";k23H7r]HE[!>/+Ci95r'<]c/4C;!r>"71[7H%GL,kU'9RkUVdNM.m5UL_)0-r%Q0?8'l/;3n(fP"h67HFW4!/9)/#f"HoZ^/!Yr#1>&.7gXlPRRQNWftAA]H_@-rA/3D=7Co-d7CU%9Fh0J9d(QQ^@m_>_Y?bYaoRD1^N@JN<=3fo[@r7]RC%EilrZPmOG:-7TY0u\5mX)?S8gc!87Pr+0b9"rL)26a+9+aT!<j[nF/qlk:0,GL[o0p6L(=.Ab-l!+ChBWdg,SWfqZ+,4[/)@-.%_4*rT/F9;Q4q/;\&[`2mZ6OOX$h=e7O%kBpN.@0ZoKi-l`sncKkck4L@X%T8fL:lLtpZ?#B"WY3BhL-4]JF4WF=Bip,]5',Ep;db74p"ksdll2)T)HkU0ZC#X*Z8eZm$sAI9pP_51@72e;`?UMLi0g:Cs=ELIfHFuu7MI])(lF@`[E/R_YK]PItQJfD.`2Fo\Ji\%(0[ph?WH6R%/&&A83Rc(-7UF0(,68rQ*JfUaHr&I\YT@hSp[e0.tTthBfb1FkX#Nj&E\Jj[-#..i>_*k9Q<gRi0_+-D;,JieV$BQ&K#Wh5qFrR#t1_8ikqb?SZi?:adn*-X<6i[g/)]WVEE&"-:6'j\XU&bR'AUlc7aC.uoL0]YnBh7^NPKD.!&7"&FS4?Y$J5K?/n;<HAOp"=aD-`GU*N(@s%a#P7q/EW"Un9anX<I%gS3%i'"N]_Z68H4&HT#]*ltY%YS@Y/4ah(e+!C@ABRNR<7kWK_948^rrj&RE1fg8N;lt<jiYcU1uOYgkT)&_#R6kEK*#7Cjl[V^ObN?s%S8dN>R(8qUgg)\7+N<s[A;-EP%SD_]0?;1K<6p!LgEP)Zc.7G`Cf%tg^*s46U0dp=ATi=AT&)3Q<Xb0gjlo*2Cq(j$DKjAt>!F\C1D\Z1+n2-Mj/snW7gU_k3`_?M!M==WcQ-*qa]SU8Gok.6!8?u1*Cjim!e$q#XVY4)VW3-`UUca>71Uq)`G(2K[ppYRd/OM68?R8)_kc:*GWCpt#AM))kg#"-N+2E]46<SIulCC@CO<<^$?\'Ml:Tt8%H#5QGFJaCrm=Z7@-1jD$IJqoo)[Qe:+1P4":PZtKb(EZXk7Zj?f^,jGJMMT9Mpm"ddQaE*FJ$oY*6,m.gfp72gImfu&3@MR&@C;A%^TW&Ba^4BK1q80*&p9rP"Oe-oN9ZeQsT1kQC4bai6i(7,QuSn'm.\Kks6$'8[;#jZoQNN<?'bE%D1N@Db.(tNqGn\d>M8VeA8)'n4qB><9=cEad]/"n#[,Q9+QOM0C@_eo1Xlp&Ffcr,VX`t>%CKkkoPP/!(n=#+i/)@(KEmE_C6i>gg)-NH/r3<M,1O-gn@C!F=KA#r!`5,&$[MmM2O>C+bRR$7<Za7)77#-FUKYqMMasRm#*DgkFZ8C[(GNPWjjK&H>LB7TnI9^/8\7dLJ$5ig7J8R6G$a,c4UjV99"<b3a;#@6T5Yo6s1G1QJPF0MRG'T.7rE]T_R#C&4iU@Xb@okPG1<[AHdXM%QBLla(6X<+oUm:6<63I=utp1!6SDm(3!;cJ39,d;!LQBTrJ/kVFG<s&D=Wg4'_-!8\ZKM'Oq4hA8RQohmKIGW`V8Ye"N%RXh8a"O*-Q/437`-*$u+=kYUZlTu3S6I$_A_m"j\DBIbBgo1AN[_;'l8-j-k?E`WFc$c\:65"kQt"gd?lj^2QL>;Hl>fq<D8\h4gg&%=[gQ*2*'Lo55TIjTt-M#lCIV<$pM6!,HRR%\_S@3$Ge1YGn,JJ?a=S6]oXjKn?_&Arp7FV)"Pg_Hds".c%YZ*g6WhB,i\g+YMq+1HP5$N/*KO1(D3N*5t=\qK'2Vs0B\gWuVM?mmRo4\IMG@qKFciOU1>A5-SNePfq]XBH>*p<nphBY;nQoq&!T^*_glhq)+?*Q9]1kp;(29J%;<Ot9MqZ%!WcZMLWhp"B*r2+oqsHb8MT%7-R0Y,rgX_?bF<Lt8fQ%t0="hSr^56dj`=N@I/A46s>")=^Y^GQ/H,9F2!fO#?5%^MIb(h02^d]q4$j5J7C:JFDQ]n?h+n5TM2h_1N,krbu3ph1`#f<n^7Q(2:$N\m36]dm1PC;&Xl7H/MDV3%`7U]0RgW_"TXo;!c`eTQTgO_Pkh&c!uFTEH11#25cm$mpEiudGp@TCC%-4#M69HnbF'aEa/;7nFl9W^DYmG'rE2.#pGLF@BX5B4R-f,Dbr*YCh1KY(Q$:WI:nAh,n27\5<r_9pN$ZT*4+OY\*bZhHofdW3?K&YPX(B;+$[L`=cOGm]sEnJoLt7>m\-2u;SG-DTr=^Y.SB4i>HAT]_Q(8\s2BsdP7`"FH=Yj@+o]P7rR.r?%r]SXam1$Kro#$$GZ'IRNdZ3>a:b`INSF&C#@^tYmLL?J+am%I\c96ON::d&4ooi`JXjW9#HY4b4IjbJeIF2#Num5'T:5gpUng,-E)=oGkCG/8mmCr")#"Z!@52(oFE"ub/!1n2`I&M+7@`3*UsmS,'j^a4~>
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000373 00000 n 
+0000000453 00000 n 
+0000000502 00000 n 
+0000000768 00000 n 
+0000007912 00000 n 
+0000008019 00000 n 
+0000008126 00000 n 
+0000008238 00000 n 
+0000008350 00000 n 
+0000008428 00000 n 
+0000008630 00000 n 
+0000011553 00000 n 
+0000011606 00000 n 
+0000011808 00000 n 
+0000015148 00000 n 
+0000015350 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+18050
+%%EOF
